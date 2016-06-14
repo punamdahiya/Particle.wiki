@@ -22,7 +22,7 @@ For IFTTT_MAT use device tdm1-2
 
 ----
 
-#### To revert back to original source code links, paste following code inside the respective .ino file
+###### To revert back to original source code links, paste following code inside the respective .ino file
 
 * https://github.com/punamdahiya/Particle/blob/master/IFTTT_LED.ino
 * https://github.com/punamdahiya/Particle/blob/master/IFTTT_Mat.ino
