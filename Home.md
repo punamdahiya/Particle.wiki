@@ -1,8 +1,8 @@
-### Hacker/Maker space Get Started page
+### Hacker/Maker space - Get Started
 
 Sketches below are built around the Particle "Photon" board and interacts with Flic button using IFTTT recipies.
 
-#### Flash code instrcutions
+#### Flash code
 
 Make sure internet button is breathing cyan that means its connected to WiFi.
 * Go to https://build.particle.io and login to test particle account using
