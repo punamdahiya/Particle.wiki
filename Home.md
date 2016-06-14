@@ -6,7 +6,9 @@ Sketches below are built around the Particle "Photon" board and interacts with F
 
 Make sure internet button is breathing cyan that means its connected to WiFi.
 * Go to https://build.particle.io and login to test particle account using
+
 Login: testdevicemozilla1@gmail.com
+
 Pwd:london2016
 
 * Select IFTTT_LED app for LED demo and IFTTT_MAT app for toddler's mat demo.
@@ -24,6 +26,6 @@ For IFTTT_MAT use device tdm1-2
 
 ###### To revert back to original source code links, paste following code inside the respective .ino file
 
-** https://github.com/punamdahiya/Particle/blob/master/IFTTT_LED.ino
-** https://github.com/punamdahiya/Particle/blob/master/IFTTT_Mat.ino
+* * https://github.com/punamdahiya/Particle/blob/master/IFTTT_LED.ino
+* * https://github.com/punamdahiya/Particle/blob/master/IFTTT_Mat.ino
 
