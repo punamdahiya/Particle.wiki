@@ -11,7 +11,7 @@ Make sure internet button is breathing cyan that means its connected to WiFi.
 
     Pwd:london2016
 
-* Select IFTTT_LED app for LED demo and IFTTT_MAT app for toddler's mat demo.
+* Select IFTTT_LED app for LED sketch and IFTTT_MAT app for toddler's mat.
 
 * Click on Devices button in https://build.particle.io, and star the device you want to flash.
 For IFTTT_LED use device tdm1-1
